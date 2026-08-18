@@ -1,0 +1,11 @@
+.git
+.github
+bin
+dist
+backups
+*.toolbackup.jsonl
+resources/tool.yaml
+resources/backups
+resources/generated
+coverage.out
+coverage.html

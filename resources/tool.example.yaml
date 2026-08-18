@@ -1,0 +1,19 @@
+version: 1
+
+# All relative resource paths are resolved from this YAML file's directory.
+resources:
+  root: .
+  backups: backups
+  templates: templates
+  openapi: openapi
+  generated: generated
+
+# Commands reference these connections by name; no database environment
+# variables or raw DSN command-line flags are supported.
+databases:
+  source:
+    dsn: "source_user:change_me@tcp(127.0.0.1:3306)/?charset=utf8mb4&parseTime=false"
+  target:
+    dsn: "target_user:change_me@tcp(127.0.0.1:3306)/?charset=utf8mb4&parseTime=false"
+  rbac:
+    dsn: "app_user:change_me@tcp(127.0.0.1:3306)/app?charset=utf8mb4&parseTime=false"

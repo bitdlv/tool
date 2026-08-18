@@ -1,0 +1,30 @@
+# Build output
+bin/
+dist/
+*.exe
+*.test
+*.out
+
+# Database backups and local YAML configuration
+backups/
+*.toolbackup.jsonl
+resources/tool.yaml
+resources/backups/*
+!resources/backups/.gitkeep
+resources/generated/*
+!resources/generated/.gitkeep
+
+# Coverage
+coverage.out
+coverage.html
+
+# IDE and OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Go workspace
+go.work
+go.work.sum

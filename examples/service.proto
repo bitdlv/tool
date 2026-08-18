@@ -1,0 +1,25 @@
+syntax = "proto3";
+
+package example.v1;
+
+service HealthService {
+  rpc Check(CheckRequest) returns (CheckResponse) {
+    option (google.api.http) = {
+      get: "/v1/health"
+    };
+  }
+
+  rpc Create(CheckRequest) returns (CheckResponse) {
+    option (google.api.http) = {
+      post: "/v1/items/{id}"
+    };
+  }
+}
+
+message CheckRequest {
+  string id = 1;
+}
+
+message CheckResponse {
+  string status = 1;
+}

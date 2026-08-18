@@ -1,0 +1,26 @@
+{
+  "swagger": "2.0",
+  "info": {"title": "Example API", "version": "1.0.0"},
+  "tags": [{"name": "Users", "description": "User service"}],
+  "paths": {
+    "/v1/users/{id}": {
+      "get": {
+        "summary": "Get user",
+        "operationId": "UserService_GetUser",
+        "tags": ["Users"],
+        "responses": {
+          "200": {"description": "OK", "schema": {"$ref": "#/definitions/User"}}
+        }
+      }
+    }
+  },
+  "definitions": {
+    "User": {
+      "type": "object",
+      "properties": {
+        "id": {"type": "integer", "description": "User identifier"},
+        "name": {"type": "string", "description": "Display name"}
+      }
+    }
+  }
+}
